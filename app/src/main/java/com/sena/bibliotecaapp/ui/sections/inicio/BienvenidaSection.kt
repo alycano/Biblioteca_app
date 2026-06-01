@@ -1,4 +1,4 @@
-package com.example.bibliotecaapp.ui.sections.inicio
+package com.sena.bibliotecaapp.ui.sections.inicio
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Text
@@ -7,7 +7,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.bibliotecaapp.ui.theme.MoradoPrincipal
+import com.sena.bibliotecaapp.ui.theme.MoradoPrincipal
 
 @Composable
 fun BienvenidaSection() {

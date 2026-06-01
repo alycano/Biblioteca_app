@@ -1,9 +1,15 @@
-package com.example.bibliotecaapp.ui.theme
+package com.sena.bibliotecaapp.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val MoradoPrincipal = Color(0xFF7C4DFF)
-val VerdePrincipal = Color(0xFF1DE9B6)
-val FondoClaro = Color(0xFFF5F5F5)
-val TextoOscuro = Color(0xFF212121)
-val TextoSecundario = Color(0xFF757575)
+// Colores base de Material Design
+val Purple80 = Color(0xFFD0BCFF)
+val PurpleGrey80 = Color(0xFFCCC2DC)
+val Pink80 = Color(0xFFEFB8C8)
+
+val Purple40 = Color(0xFF6650a4)
+val PurpleGrey40 = Color(0xFF625b71)
+val Pink40 = Color(0xFF7D5260)
+
+// Color personalizado para BienvenidaSection
+val MoradoPrincipal = Color(0xFF6200EE)

@@ -4,13 +4,14 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import com.example.bibliotecaapp.ui.sections.inicio.BienvenidaSection
 import androidx.compose.ui.unit.dp
+// CORRECCIÓN: Cambiamos 'com.example' por 'com.sena'
+import com.sena.bibliotecaapp.ui.sections.inicio.BienvenidaSection
 
 @Composable
 fun InicioScreen(onNavegarALista: () -> Unit) {
     Column(modifier = Modifier.fillMaxSize()) {
-        // Llamamos a la sección organizada
+        // Ahora al ser el mismo paquete, esto funcionará
         BienvenidaSection()
 
         Button(
